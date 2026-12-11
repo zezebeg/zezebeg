@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="325" height="195" viewBox="0 0 325 195" role="img" aria-label="Most Used Languages">
+<rect x="0.5" y="0.5" rx="6" width="324" height="194" fill="#fffefe" stroke="#e4e2e2"/>
+<text x="25" y="35" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:18px;font-weight:600" fill="#2f80ed">Most Used Languages</text>
+<clipPath id="bar"><rect x="25" y="55" width="275" height="8" rx="4"/></clipPath>
+<g clip-path="url(#bar)">
+<rect x="25.00" y="55" width="177.17" height="8" fill="#3572A5"/>
+<rect x="202.17" y="55" width="58.25" height="8" fill="#3178c6"/>
+<rect x="260.42" y="55" width="23.40" height="8" fill="#336790"/>
+<rect x="283.82" y="55" width="14.28" height="8" fill="#663399"/>
+<rect x="298.10" y="55" width="1.11" height="8" fill="#e34c26"/>
+<rect x="299.21" y="55" width="0.79" height="8" fill="#f1e05a"/>
+</g>
+<circle cx="30" cy="86" r="5" fill="#3572A5"/><text x="42" y="90" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:12px" fill="#434d58">Python 64.4%</text>
+<circle cx="180" cy="86" r="5" fill="#3178c6"/><text x="192" y="90" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:12px" fill="#434d58">TypeScript 21.2%</text>
+<circle cx="30" cy="111" r="5" fill="#336790"/><text x="42" y="115" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:12px" fill="#434d58">PLpgSQL 8.5%</text>
+<circle cx="180" cy="111" r="5" fill="#663399"/><text x="192" y="115" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:12px" fill="#434d58">CSS 5.2%</text>
+<circle cx="30" cy="136" r="5" fill="#e34c26"/><text x="42" y="140" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:12px" fill="#434d58">HTML 0.4%</text>
+<circle cx="180" cy="136" r="5" fill="#f1e05a"/><text x="192" y="140" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:12px" fill="#434d58">JavaScript 0.3%</text>
+</svg>
