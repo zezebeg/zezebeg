@@ -73,8 +73,8 @@
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zezebeg&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zezebeg&layout=compact&hide_border=true" alt="Top languages">
+  <img height="165" src="assets/stats.svg" alt="GitHub stats">
+  <img height="165" src="assets/top-langs.svg" alt="Top languages">
 </p>
 
 ---
